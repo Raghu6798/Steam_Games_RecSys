@@ -1,0 +1,5 @@
+outs:
+- md5: af172e3eb47f0a0a6479ede8dd4453d7
+  size: 193068018
+  hash: md5
+  path: users.csv

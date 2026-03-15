@@ -1,0 +1,4 @@
+[core]
+    remote = steam-remote
+['remote "steam-remote"']
+    url = s3://steam-mlops-data-bda-project

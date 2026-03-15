@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.wsl_venv
+.env*
+mlruns
+infra
+dagster-tutorial
+.dvc
+.tmp_dagster_home
+mlflow.db

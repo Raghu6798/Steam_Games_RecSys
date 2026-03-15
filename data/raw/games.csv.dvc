@@ -1,0 +1,5 @@
+outs:
+- md5: 22386bf6aa9b940b24723962b0d57913
+  size: 4863790
+  hash: md5
+  path: games.csv

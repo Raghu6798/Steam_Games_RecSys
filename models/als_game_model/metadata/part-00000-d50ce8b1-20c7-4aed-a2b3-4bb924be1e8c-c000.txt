@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.recommendation.ALSModel","timestamp":1773549148359,"sparkVersion":"4.1.1","uid":"ALS_dab8d0ad2e10","paramMap":{"blockSize":4096,"coldStartStrategy":"drop","itemCol":"app_id","userCol":"user_id"},"defaultParamMap":{"blockSize":4096,"coldStartStrategy":"nan","itemCol":"item","predictionCol":"prediction","userCol":"user"},"rank":10}

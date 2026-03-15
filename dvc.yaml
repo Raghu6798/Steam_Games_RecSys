@@ -1,0 +1,9 @@
+stages:
+  ingest:
+    cmd: python src/ingestion.py
+    deps:
+      - data/raw/recommendations.csv
+      - data/raw/games.csv
+      - data/raw/games_metadata.json
+    outs:
+      - data/processed/golden_dataset.parquet
